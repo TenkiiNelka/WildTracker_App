@@ -60,3 +60,11 @@ This project uses Supabase for backend services.
 ---
 
 **WildTracker – Making Wildlife Observation Smarter, More Accessible, and More Connected.** 🐾
+
+## 📱 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+
+
