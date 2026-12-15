@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154126333268",
+    "project_id": "wildlifetracker2224",
+    "storage_bucket": "wildlifetracker2224.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154126333268:android:22aa88341faaac3c89c4c1",
+        "android_client_info": {
+          "package_name": "com.example.wildlifetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHaxmMc26pVrCvtqmSN_4WjW6fD0E5Rps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
