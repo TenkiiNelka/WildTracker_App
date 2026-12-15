@@ -83,8 +83,7 @@ This project uses Supabase for backend services.
 ### Wildlife Map
 ![Wildlife Map](screenshots/map.jpeg)
 
-### Past Records
-![Past Records](screenshots/past%20records.jpeg)
+
 
 ### Statistics & Analytics
 ![Statistics](screenshots/statistics.jpeg)
