@@ -66,5 +66,36 @@ This project uses Supabase for backend services.
 ### Dashboard
 ![Dashboard](screenshots/dashboard.jpeg)
 
+### Splash Screen
+![Splash Screen](screenshots/splashscreen.jpeg)
+
+### Authentication
+
+#### Sign In
+![Sign In](screenshots/signin.jpeg)
+
+#### Sign Out
+![Sign Out](screenshots/signout.jpeg)
+
+### Observation Management
+
+#### Observation Form
+![Observation Form](screenshots/observationform.jpeg)
+
+#### Observation Details
+![Observation Details](screenshots/observationdetails.jpeg)
+
+#### Observation Details – View 1
+![Observation Details 1](screenshots/observationdetails1.jpeg)
+
+#### Observation Details – View 2
+![Observation Details 2](screenshots/observationdetails2.jpeg)
+
+### Wildlife Map
+![Wildlife Map](screenshots/map.jpeg)
+
+### Past Records
+![Past Records](screenshots/past_records.jpeg)
+
 
 
