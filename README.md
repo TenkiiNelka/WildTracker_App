@@ -80,22 +80,18 @@ This project uses Supabase for backend services.
 ### Observation Management
 
 #### Observation Form
-![Observation Form](screenshots/observation%20details%201.jpeg)
+![Observation Form](screenshots/observation%20form%201.jpeg)
 
 #### Observation Details
-![Observation Details](screenshots/observation details.jpeg)
+![Observation Details](screenshots/observation%20details%201.jpeg)
 
-#### Observation Details – View 1
-![Observation Details 1](screenshots/observation details 1.jpeg)
 
-#### Observation Details – View 2
-![Observation Details 2](screenshots/observation details 2.jpeg)
 
 ### Wildlife Map
 ![Wildlife Map](screenshots/map.jpeg)
 
 ### Past Records
-![Past Records](screenshots/past records.jpeg)
+![Past Records](screenshots/past%20records%201.jpeg)
 
 
 
