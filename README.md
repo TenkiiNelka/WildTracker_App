@@ -80,7 +80,7 @@ This project uses Supabase for backend services.
 ### Observation Management
 
 #### Observation Form
-![Observation Form](screenshots/observation form.jpeg)
+![Observation Form](screenshots/observation%20details%201.jpeg)
 
 #### Observation Details
 ![Observation Details](screenshots/observation details.jpeg)
